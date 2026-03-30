@@ -12,6 +12,17 @@ Aplicación en Python para gestionar deudas personales.
 - Python
 - SQLite
 - OpenPyXL
+  
+## Cómo ejecutar
+1. Descargar el repositorio
+2. Ejecutar el archivo gestor_deudas.py
+
+## Aprendizajes
+
+- Manejo de bases de datos con SQLite
+- Lógica de negocio en Python
+- Validación de datos de usuario
+- Exportación de datos a Excel
 
 ## Autor
 Agustin Fionda
